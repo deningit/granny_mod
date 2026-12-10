@@ -1,0 +1,5 @@
+﻿<Project>
+  <PropertyGroup>
+    <GrannyDir>C:\Path\To\Granny</GrannyDir>
+  </PropertyGroup>
+</Project>

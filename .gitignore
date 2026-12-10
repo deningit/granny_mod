@@ -1,0 +1,9 @@
+﻿LocalConfig.props
+mod/bin/
+mod/obj/
+.vs/
+*.user
+brain/.venv/
+brain/__pycache__/
+*.pyc
+.env
